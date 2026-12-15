@@ -21,7 +21,7 @@ namespace praktika7
     public partial class MainWindow : Window
     {
         // наш автомобиль
-        Avtomobil Shtuka = new Avtomobil("Toyota", "Camry", 2018, 90000, "белый");
+        Avtomobil Shtuka = new Avtomobil("Toyota", "Camry", 2028, 90000, "белый");
 
         /// <summary>
         /// Конструктор окна, сразу показываем информацию
