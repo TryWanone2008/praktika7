@@ -114,5 +114,11 @@ namespace praktika7
             string Peremennaya = Shtuka.Perezagruzka();
             Pokazat(Peremennaya);
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            DigitWindow digitWindow = new DigitWindow();
+            digitWindow.Show();
+        }
     }
 }

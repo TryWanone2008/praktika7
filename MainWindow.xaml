@@ -55,6 +55,7 @@
             <Button x:Name="BtnObsluzhivanie" Content="Обслуживание" Click="BtnObsluzhivanie_Click"/>
             <Button x:Name="BtnMoyka" Content="Мойка" Click="BtnMoyka_Click"/>
             <Button x:Name="BtnPerezagruzka" Content="Перезагрузка" Click="BtnPerezagruzka_Click"/>
+            <Button Content="zadane" Margin="0" d:LayoutOverrides="Height" Click="Button_Click"/>
         </StackPanel>
     </Grid>
 </Window>
