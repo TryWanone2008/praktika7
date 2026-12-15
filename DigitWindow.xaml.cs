@@ -36,7 +36,7 @@ namespace praktika7
 
             number = Math.Abs(number);
 
-            if (number < 10 || number > 99)
+            if (number < 10 || number > 100)
             {
                 MessageBox.Show("Введите двузначное число!");
                 return;
