@@ -1,0 +1,60 @@
+﻿<Window x:Class="praktika7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:praktika7"
+        mc:Ignorable="d"
+        Title="Автомобиль" Height="560" Width="820"
+        WindowStartupLocation="CenterScreen" Background="#E2EFD9" FontSize="16">
+
+    <Window.Resources>
+        <!-- Стиль для всех кнопок, чтобы были зелёные -->
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#C5E0B3"/>
+            <Setter Property="BorderBrush" Value="#548235"/>
+            <Setter Property="Foreground" Value="#375623"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Margin" Value="0,5,0,0"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="32"/>
+            <Setter Property="BorderBrush" Value="#548235"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левая часть: вывод информации -->
+        <Border Grid.Column="0" Background="White" BorderBrush="#548235" BorderThickness="2" Margin="0,0,15,0" Padding="10">
+            <StackPanel>
+                <TextBlock Text="Информация об автомобиле" FontSize="20" FontWeight="Bold" Foreground="#375623"/>
+                <TextBlock x:Name="TbVyvod" Margin="0,15,0,0" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Правая часть: ввод и кнопки -->
+        <StackPanel Grid.Column="1">
+            <Border Background="#C5E0B3" Padding="10" BorderBrush="#548235" BorderThickness="2">
+                <StackPanel>
+                    <TextBlock Text="Пробег (км):" Foreground="#375623"/>
+                    <TextBox x:Name="TbProbeg" Text="1000"/>
+                    <TextBlock Text="Новый цвет:" Margin="0,10,0,0" Foreground="#375623"/>
+                    <TextBox x:Name="TbCvet" Text="красный"/>
+                </StackPanel>
+            </Border>
+
+            <Button x:Name="BtnSostoyanie" Content="Текущее состояние" Margin="0,15,0,0" Click="BtnSostoyanie_Click"/>
+            <Button x:Name="BtnEzda" Content="Езда" Click="BtnEzda_Click"/>
+            <Button x:Name="BtnPokraska" Content="Покраска" Click="BtnPokraska_Click"/>
+            <Button x:Name="BtnObsluzhivanie" Content="Обслуживание" Click="BtnObsluzhivanie_Click"/>
+            <Button x:Name="BtnMoyka" Content="Мойка" Click="BtnMoyka_Click"/>
+            <Button x:Name="BtnPerezagruzka" Content="Перезагрузка" Click="BtnPerezagruzka_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
